@@ -1,0 +1,20 @@
+{
+  "name": "powerplatform_dataverse_client",
+  "package": "PowerPlatform-Dataverse-Client",
+  "version": "1.0.0",
+  "title": "مكتبة powerplatform_dataverse_client — مكتبة PowerPlatform للغة APL للغة APL",
+  "description": "مكتبة PowerPlatform للغة APL. كلمات عربية للغة APL تلف حزمة PowerPlatform.",
+  "entry": "powerplatform_dataverse_client_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "PowerPlatform-Dataverse-Client"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "powerplatform_dataverse_client"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-powerplatform_dataverse_client"
+}

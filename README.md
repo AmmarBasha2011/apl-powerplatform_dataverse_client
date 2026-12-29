@@ -1,3 +1,5 @@
+Last updated: 2026-12-06
+
 # مكتبة powerplatform_dataverse_client للغة APL
 
 مكتبة PowerPlatform للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `PowerPlatform`.
